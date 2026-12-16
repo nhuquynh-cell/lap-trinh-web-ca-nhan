@@ -6,7 +6,7 @@ $gioiThieu = "Sinh viên năm 2 ngành Công nghệ thông tin, đang học môn
 $duAnDaLam = [
     [
         "ten" => "Dự án Lập trình Web (đang thực hiện cùng nhóm)",
-        "moTa" => "Xây dựng website theo đề tài dự kiến của nhóm, dùng PHP và MySQL."
+        "moTa" => "Xây dựng website theo Chủ đề 7: Website luyện tập trắc nghiệm theo chủ đề, dùng PHP và MySQL.",
     ],
     [
         "ten" => "Bài tập lớn Cấu trúc dữ liệu và Giải thuật",
