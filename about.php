@@ -13,8 +13,8 @@ $duAnDaLam = [
         "moTa" => "Hệ thống quản lý sách thư viện bằng C++ và báo cáo tổng hợp."
     ],
     [
-        "ten" => "Ứng dụng quản lý (Java Desktop)",
-        "moTa" => "Ứng dụng quản lý bằng Java kết nối cơ sở dữ liệu."
+        "ten" => "Ứng dụng quản lý kho hàng",
+        "moTa" => "Ứng dụng quản lý kho hàng bằng Java kết nối cơ sở dữ liệu."
     ]
 ];
 ?>
