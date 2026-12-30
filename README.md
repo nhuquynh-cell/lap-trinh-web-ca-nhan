@@ -1,10 +1,5 @@
-# Lập trình Web — Hồ sơ thực hành cá nhân
+# Bai ca nhan - Bai 4_CSDL
 
-- **Thành viên:** Nguyễn Thị Như Quỳnh
-- **Ngành / Trường:** Công nghệ thông tin — Trường Đại học Thủ đô Hà Nội
-- **Môi trường local:** MAMP (PHP 8.3.36, MySQL 8.0.46, phpMyAdmin)
-- **Đề tài nhóm:** Chủ đề 7 — Website luyện tập trắc nghiệm theo chủ đề
-
-## Cấu trúc thư mục
-- `about.php`: Trang giới thiệu bản thân và các dự án đã làm .
-- `buoi1/` đến `buoi9/`: Thư mục lưu bài tập thực hành 9 buổi học của học phần.
+- ERD ca nhan: dat file `.drawio` va anh `.png` trong `erd/`
+- Truy van SQL (3 cau SELECT JOIN/GROUP BY): `sql/queries_ca_nhan.sql`
+- Anh chup ket qua chay tren phpMyAdmin: `screenshots/test.jpg`, `screenshots/test2.jpg`, `screenshots/test3.jpg`
